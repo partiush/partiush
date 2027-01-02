@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8f7f2">
 <title>Flow Field Art | Draw with Blue Lines | Partiush</title>
-<meta name="description" content="Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them. Drag the current and download your artwork.">
+<meta name="description" content="Tap the ink to send out a ripple. Drag the whirlpool off centre to pull the lines into folds. Stir the ink and download your artwork.">
 <link rel="canonical" href="https://www.partiush.com/blue-current/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Partiush">
 <meta property="og:title" content="Flow Field Art | Draw with Blue Lines | Partiush">
-<meta property="og:description" content="Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them. Drag the current and download your artwork.">
+<meta property="og:description" content="Tap the ink to send out a ripple. Drag the whirlpool off centre to pull the lines into folds. Stir the ink and download your artwork.">
 <meta property="og:url" content="https://www.partiush.com/blue-current/">
 <meta property="og:image" content="https://www.partiush.com/print-current.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,12 +22,12 @@
 <link rel="icon" href="/icon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.partiush.com/#site","name":"Partiush","url":"https://www.partiush.com/"},{"@type":"WebApplication","operatingSystem":"Any","applicationCategory":"DesignApplication","browserRequirements":"JavaScript and Canvas","name":"Blue Current","description":"Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them. Drag the current and download your artwork.","url":"https://www.partiush.com/blue-current/","image":"https://www.partiush.com/print-current.jpg","isPartOf":{"@id":"https://www.partiush.com/#site"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.partiush.com/#site","name":"Partiush","url":"https://www.partiush.com/"},{"@type":"WebApplication","operatingSystem":"Any","applicationCategory":"DesignApplication","browserRequirements":"JavaScript and Canvas","name":"Blue Current","description":"Tap the ink to send out a ripple. Drag the whirlpool off centre to pull the lines into folds. Stir the ink and download your artwork.","url":"https://www.partiush.com/blue-current/","image":"https://www.partiush.com/print-current.jpg","isPartOf":{"@id":"https://www.partiush.com/#site"}}]}</script>
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <link rel="preload" href="/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=98d239fdd8b2">
-<script defer src="/app.js?v=98d239fdd8b2"></script>
+<link rel="stylesheet" href="/style.css?v=6e73308cc60f">
+<script defer src="/app.js?v=6e73308cc60f"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -51,15 +51,20 @@
 </header>
 <main>
 <div class="intro">
-<div class="ticket"><span id="num">02</span> <i></i> <span id="kind">Flow field</span></div>
+<div class="ticket">
+<button id="back" aria-label="Previous experiment"><svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+<span><span id="num">02</span> / <span id="total">04</span></span>
+<button id="next" aria-label="Next experiment"><svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+<i></i><span id="kind">Flow field</span></div>
 <h1 aria-live="polite">Blue Current</h1>
-<p id="description">Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them.</p>
+<p id="description">Tap the ink to send out a ripple. Drag the whirlpool off centre to pull the lines into folds.</p>
 </div>
 <section class="stage" aria-label="Interactive artwork">
 <canvas width="820" height="640" tabindex="0" aria-label="Drag to rotate. Use the arrow keys to adjust."></canvas>
 <div class="tools">
 <button class="icon" id="motion" aria-label="Pause motion"><svg><use href="#pause"/></svg></button>
-<span id="hint"><svg><use href="#drag"/></svg><span>Drag the current</span></span>
+<button id="action">Spin</button>
+<span id="hint"><svg><use href="#drag"/></svg><span>Stir the ink</span></span>
 <button class="icon" id="copy" aria-label="Copy link to these settings"><svg><use href="#share"/></svg></button>
 <button class="icon" id="png" aria-label="Download artwork as PNG"><svg><use href="#download"/></svg></button>
 <button class="icon" id="focus" aria-label="Expand artwork"><svg><use href="#expand"/></svg></button>

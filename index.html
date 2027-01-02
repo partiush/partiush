@@ -26,8 +26,8 @@
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <link rel="preload" href="/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=98d239fdd8b2">
-<script defer src="/app.js?v=98d239fdd8b2"></script>
+<link rel="stylesheet" href="/style.css?v=6e73308cc60f">
+<script defer src="/app.js?v=6e73308cc60f"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -51,15 +51,20 @@
 </header>
 <main>
 <div class="intro">
-<div class="ticket"><span id="num">01</span> <i></i> <span id="kind">Sculpture</span></div>
+<div class="ticket">
+<button id="back" aria-label="Previous experiment"><svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+<span><span id="num">01</span> / <span id="total">04</span></span>
+<button id="next" aria-label="Next experiment"><svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+<i></i><span id="kind">Sculpture</span></div>
 <h1 aria-live="polite">Knot Theory</h1>
-<p id="description">A single strand tied back into itself. Change the number of turns and see where it crosses.</p>
+<p id="description">Flick the knot to send it spinning. Catch it with a touch, or twist it between two fingers.</p>
 </div>
 <section class="stage" aria-label="Interactive artwork">
 <canvas width="820" height="640" tabindex="0" aria-label="Drag to rotate. Use the arrow keys to adjust."></canvas>
 <div class="tools">
 <button class="icon" id="motion" aria-label="Pause motion"><svg><use href="#pause"/></svg></button>
-<span id="hint"><svg><use href="#drag"/></svg><span>Drag to rotate</span></span>
+<button id="action">Spin</button>
+<span id="hint"><svg><use href="#drag"/></svg><span>Flick or pinch</span></span>
 <button class="icon" id="copy" aria-label="Copy link to these settings"><svg><use href="#share"/></svg></button>
 <button class="icon" id="png" aria-label="Download artwork as PNG"><svg><use href="#download"/></svg></button>
 <button class="icon" id="focus" aria-label="Expand artwork"><svg><use href="#expand"/></svg></button>
