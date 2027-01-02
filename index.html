@@ -3,57 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Afterlight | Partiush</title>
-<meta name="theme-color" content="#0c1110">
-<meta name="description" content="Turn through five photographic worlds, from a forest in fog to an open night sky. An interactive 360-degree journey by Partiush.">
+<title>Imago — A nocturnal garden by Partiush</title>
+<meta name="theme-color" content="#081616">
+<meta name="description" content="Unfold three imaginary moths in a moonlit forest. Turn their wings, scatter their scales and watch them transform in Imago, an interactive artwork by Partiush.">
 <link rel="canonical" href="https://www.partiush.com/">
-<meta property="og:title" content="Afterlight | Partiush">
+<meta property="og:title" content="Imago — Partiush">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.partiush.com/">
-<meta property="og:image" content="https://www.partiush.com/print-current.jpg?v=64c3e4c59b35">
-<meta property="og:description" content="A 360-degree passage through mist, stone, snow, dusk and night.">
+<meta property="og:image" content="https://www.partiush.com/print-current.jpg?v=4bf226ebd4a7">
+<meta property="og:description" content="Three imaginary moths. One night in an interactive forest.">
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/print-current.jpg?v=64c3e4c59b35" as="image" fetchpriority="high">
-<link rel="stylesheet" href="/style.css?v=64c3e4c59b35">
-<script src="/app.js?v=64c3e4c59b35" defer></script>
+<link rel="preload" href="/print-pool.jpg?v=4bf226ebd4a7" as="image" fetchpriority="high">
+<link rel="stylesheet" href="/style.css?v=4bf226ebd4a7">
+<script src="/app.js?v=4bf226ebd4a7" defer></script>
 </head>
-<body data-version="64c3e4c59b35">
+<body data-version="4bf226ebd4a7">
 <main id="stage">
-  <div id="view" tabindex="0" role="region" aria-label="Panoramic view. Drag to look around. Use arrow keys to turn, plus and minus to zoom, and Page Down or Page Up to change scenes.">
-    <canvas id="lens"></canvas><canvas id="air"></canvas>
-  </div>
-  <header>
-    <a class="brand" href="/">Partiush</a>
-    <div class="instruments">
-      <button id="sound" aria-pressed="false" aria-label="Ambient sound" title="Ambient sound"><i></i><i></i><i></i><i></i><i></i></button>
-      <button id="menu" aria-haspopup="dialog">Scenes <span>05</span></button>
-    </div>
-  </header>
-  <section id="caption" aria-live="polite" aria-atomic="true">
-    <div class="overline"><span id="number">01</span><em></em><span id="label">Mist</span></div>
-    <h1>Afterlight</h1>
-    <p id="guide">Drag to look around. Double tap to zoom.</p>
-  </section>
-  <div id="actions">
-    <button id="play" title="Pause motion" aria-label="Pause motion"><svg viewBox="0 0 24 24"><path d="M8 4v16M16 4v16"/></svg></button>
-    <button id="photo" title="Save this view" aria-label="Save this view"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></svg></button>
-    <button id="clear" title="Hide titles" aria-label="Hide titles" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
-  </div>
-  <footer>
-    <button id="previous" aria-label="Previous scene"><svg viewBox="0 0 28 18"><path d="M1 9h26M9 1 1 9l8 8"/></svg></button>
-    <nav aria-label="Skip to scene"><a href="#mist" aria-label="Veil" title="Veil"></a><a href="#nave" aria-label="Reliquary" title="Reliquary"></a><a href="#snow" aria-label="Stillness" title="Stillness"></a><a href="#dusk" aria-label="Ember" title="Ember"></a><a href="#night" aria-label="Nocturne" title="Nocturne"></a></nav>
-    <button id="next"><span>Next scene</span><svg viewBox="0 0 28 18"><path d="M1 9h26M19 1l8 8-8 8"/></svg></button>
-  </footer>
-  <output role="status" id="notice"></output>
+<div id="view" tabindex="0" role="region" aria-label="Moth in a forest. Drag to turn. Pinch or use plus and minus to zoom. Hold to transform, or use left and right arrows.">
+<canvas id="lens"></canvas></div>
+<header>
+ <a class="brand" href="/" aria-label="Partiush home"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M23 17C18 9 6 2 0 3c0 16 5 19 18 19C9 23 5 28 8 35c8 2 12-3 15-10l1 11 1-11c3 7 7 12 15 10 3-7-1-12-10-13 13 0 18-3 18-19-6-1-18 6-23 14l4-11-5 9-5-9Z"/></svg>Partiush</a>
+ <div class="edition"><b>IMAGO</b><i></i>A nocturnal garden</div>
+ <div class="controls">
+  <button id="sound" aria-label="Ambient sound" aria-pressed="false"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span id="level">Sound off</span></button>
+  <button id="menu" aria-haspopup="dialog">Index <span class="bars"></span></button>
+ </div>
+</header>
+<div id="rail">
+ <button id="zoom" aria-label="Inspect wings" title="Inspect wings" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6 10h8M10 6v8"/></svg></button>
+ <button id="photo" aria-label="Save artwork" title="Save artwork"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+ <button id="play" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
+</div>
+<section id="caption" aria-live="polite" aria-atomic="true">
+ <div id="chapter"><i></i><span id="subtitle">The last light</span></div>
+ <h1>Ember</h1>
+</section>
+<footer>
+ <span class="instruction"><svg viewBox="0 0 40 18"><path d="M1 9h38M8 2 1 9l7 7M32 2l7 7-7 7"/></svg>Drag to turn</span>
+ <button id="transform" aria-label="Transform into the next moth"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="25"/><circle id="meter" cx="27" cy="27" r="25" pathLength="100"/><path d="M27 13Q28 26 40 27Q28 28 27 41Q26 28 14 27Q26 26 27 13Z"/></svg>Hold to transform</button>
+ <nav aria-label="Moth navigation">
+  <button id="previous" aria-label="Previous moth"><svg viewBox="0 0 40 18"><path d="M1 9h38M9 1 1 9l8 8"/></svg></button>
+  <span id="number">01</span><i></i><span class="total">03</span>
+  <button id="next" aria-label="Next moth"><svg viewBox="0 0 40 18"><path d="M1 9h38M31 1l8 8-8 8"/></svg></button>
+ </nav>
+</footer>
+<output role="status" id="notice">Entering the garden</output>
 </main>
 <dialog id="directory" aria-labelledby="heading">
-  <div class="row"><h2 id="heading">Afterlight</h2><button id="close">Close <span aria-hidden="true">&#215;</span></button></div>
-  <div id="titles"><a href="#mist"><small>01</small>Veil<img loading="lazy" alt="" src="/print-current.jpg?v=64c3e4c59b35"></a><a href="#nave"><small>02</small>Reliquary<img loading="lazy" alt="" src="/print-knot.jpg?v=64c3e4c59b35"></a><a href="#snow"><small>03</small>Stillness<img loading="lazy" alt="" src="/print-echo.jpg?v=64c3e4c59b35"></a><a href="#dusk"><small>04</small>Ember<img loading="lazy" alt="" src="/print-pool.jpg?v=64c3e4c59b35"></a><a href="#night"><small>05</small>Nocturne<img loading="lazy" alt="" src="/print-mirror.jpg?v=64c3e4c59b35"></a></div>
-  <div class="tourRow"><button id="tour"><svg viewBox="0 0 24 24"><path d="M6 3v18l13-9z"/></svg>Play journey</button><div class="credits">Panoramic photography from <a href="https://polyhaven.com/" target="_blank" rel="noopener noreferrer">Poly Haven</a> &nbsp; / &nbsp; CC0</div></div>
+ <div class="row"><h2 id="heading">Imago</h2><button id="close">Close <span>×</span></button></div>
+ <p class="lede">Three invented moths, from sunset to starlight. Turn them in the light or hold the screen to scatter their scales.</p>
+ <div id="titles"><a href="#ember"><small>01</small><strong>Ember</strong><span>Two false eyes open on the lower wings. A thousand little fires follow them into the dark.</span></a><a href="#rift"><small>02</small><strong>Rift</strong><span>Turn the wings away from the light. Blue slips through the folds, leaving a line of silver along each edge.</span></a><a href="#vesper"><small>03</small><strong>Vesper</strong><span>The long tails catch the air a beat after the wings. Follow their wake as the forest turns to gold.</span></a></div>
+ <div class="row end"><button id="tour">Play all three <span>↗</span></button><small>Art &amp; code by Partiush</small></div>
 </dialog>
-<noscript><style>header,footer,#actions,#guide{display:none}#view{background-image:url(/print-current.jpg?v=64c3e4c59b35)}</style><p>Enable JavaScript to explore in 360 degrees.</p></noscript>
+<noscript><style>#stage{background:center/cover url(/print-current.jpg?v=4bf226ebd4a7)}#view,footer,.controls,#rail,#notice{display:none}</style></noscript>
 </body>
 </html>
