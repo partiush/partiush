@@ -4,14 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8f7f2">
-<meta name="description" content="Partiush's interactive playground. Twist a sculpture, draw in blue ink, stretch a word or throw a pool ball. Save and share what you make.">
-<title>Partiush — A personal playground</title>
+<title>Partiush | Interactive Art Playground</title>
+<meta name="description" content="Play with interactive art in your browser. Spin a 3D knot, shape flowing ink, make kinetic typography and throw bouncing discs. Save your own artwork.">
 <link rel="canonical" href="https://www.partiush.com/">
-<link rel="icon" href="./mark.svg" type="image/svg+xml">
-<link rel="preload" href="./bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="./instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./style.css?v=779f01e07141">
-<script defer src="./app.js?v=779f01e07141"></script>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Partiush">
+<meta property="og:title" content="Partiush | Interactive Art Playground">
+<meta property="og:description" content="Play with interactive art in your browser. Spin a 3D knot, shape flowing ink, make kinetic typography and throw bouncing discs. Save your own artwork.">
+<meta property="og:url" content="https://www.partiush.com/">
+<meta property="og:image" content="https://www.partiush.com/print-knot.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Knot Theory by Partiush">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.partiush.com/#site","name":"Partiush","url":"https://www.partiush.com/"},{"@type":"CollectionPage","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knot Theory","url":"https://www.partiush.com/knot-theory/"},{"@type":"ListItem","position":2,"name":"Blue Current","url":"https://www.partiush.com/blue-current/"},{"@type":"ListItem","position":3,"name":"Type Echo","url":"https://www.partiush.com/type-echo/"},{"@type":"ListItem","position":4,"name":"Pocket Pool","url":"https://www.partiush.com/pocket-pool/"}]},"name":"Interactive Art Playground","description":"Play with interactive art in your browser. Spin a 3D knot, shape flowing ink, make kinetic typography and throw bouncing discs. Save your own artwork.","url":"https://www.partiush.com/","image":"https://www.partiush.com/print-knot.jpg","isPartOf":{"@id":"https://www.partiush.com/#site"}}]}</script>
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=98d239fdd8b2">
+<script defer src="/app.js?v=98d239fdd8b2"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -28,7 +44,7 @@
 <symbol id="drag" viewBox="0 0 24 24"><path d="M2 12h20M6 8l-4 4 4 4m12-8 4 4-4 4"/></symbol>
 </svg>
 <header>
-<a class="brand" href="#knot"><img src="./mark.svg" width="35" height="35" alt="">Partiush</a>
+<a class="brand" href="/"><img src="/mark.svg" width="35" height="35" alt="">Partiush</a>
 <span class="tag">Personal playground</span>
 <button id="library"><svg><use href="#bookmark"/></svg>Saved <span id="count">0</span></button>
 <button id="about">About <svg><use href="#arrow"/></svg></button>
@@ -37,7 +53,7 @@
 <div class="intro">
 <div class="ticket"><span id="num">01</span> <i></i> <span id="kind">Sculpture</span></div>
 <h1 aria-live="polite">Knot Theory</h1>
-<p id="description"></p>
+<p id="description">A single strand tied back into itself. Change the number of turns and see where it crosses.</p>
 </div>
 <section class="stage" aria-label="Interactive artwork">
 <canvas width="820" height="640" tabindex="0" aria-label="Drag to rotate. Use the arrow keys to adjust."></canvas>
@@ -60,8 +76,9 @@
 </div>
 </section>
 </main>
-<nav aria-label="Experiments"></nav>
-<noscript>These experiments need JavaScript. Enable it to play with the pieces.</noscript>
+<nav aria-label="Experiments"><a href="/knot-theory/">Knot Theory</a><a href="/blue-current/">Blue Current</a><a href="/type-echo/">Type Echo</a><a href="/pocket-pool/">Pocket Pool</a></nav>
+<details id="notes"><summary>What can you make here?</summary><p>Start with a strand of orange tubing, a field of ink, a word or a handful of discs. Each piece runs in your browser. Pause at a frame you like and download a square print, or copy a link to let someone else play with your settings.</p></details>
+<noscript><img width="1200" height="630" src="https://www.partiush.com/print-knot.jpg" alt="Knot Theory by Partiush">These experiments need JavaScript. Enable it to play with the pieces.</noscript>
 <dialog aria-labelledby="dialog-title">
 <div class="dialoghead"><h2 id="dialog-title"></h2><button class="icon" id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
 <div id="inside"></div>

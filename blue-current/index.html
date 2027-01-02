@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f2">
+<title>Flow Field Art | Draw with Blue Lines | Partiush</title>
+<meta name="description" content="Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them. Drag the current and download your artwork.">
+<link rel="canonical" href="https://www.partiush.com/blue-current/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Partiush">
+<meta property="og:title" content="Flow Field Art | Draw with Blue Lines | Partiush">
+<meta property="og:description" content="Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them. Drag the current and download your artwork.">
+<meta property="og:url" content="https://www.partiush.com/blue-current/">
+<meta property="og:image" content="https://www.partiush.com/print-current.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Blue Current by Partiush">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.partiush.com/#site","name":"Partiush","url":"https://www.partiush.com/"},{"@type":"WebApplication","operatingSystem":"Any","applicationCategory":"DesignApplication","browserRequirements":"JavaScript and Canvas","name":"Blue Current","description":"Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them. Drag the current and download your artwork.","url":"https://www.partiush.com/blue-current/","image":"https://www.partiush.com/print-current.jpg","isPartOf":{"@id":"https://www.partiush.com/#site"}}]}</script>
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=98d239fdd8b2">
+<script defer src="/app.js?v=98d239fdd8b2"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 21V4q0-2 2-2h10q2 0 2 2v17l-7-5z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-4m4-6q2-2 4-2h3m-3-3 3 3-3 3"/></symbol>
+<symbol id="undo" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M9 15l6-6m-4-3 2-2a5 5 0 0 1 7 7l-2 2m-5 5-2 2a5 5 0 0 1-7-7l2-2"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M3 15v6h6"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="drag" viewBox="0 0 24 24"><path d="M2 12h20M6 8l-4 4 4 4m12-8 4 4-4 4"/></symbol>
+</svg>
+<header>
+<a class="brand" href="/"><img src="/mark.svg" width="35" height="35" alt="">Partiush</a>
+<span class="tag">Personal playground</span>
+<button id="library"><svg><use href="#bookmark"/></svg>Saved <span id="count">0</span></button>
+<button id="about">About <svg><use href="#arrow"/></svg></button>
+</header>
+<main>
+<div class="intro">
+<div class="ticket"><span id="num">02</span> <i></i> <span id="kind">Flow field</span></div>
+<h1 aria-live="polite">Blue Current</h1>
+<p id="description">Hundreds of fine blue lines follow the same current. Move the whirlpool to redirect them.</p>
+</div>
+<section class="stage" aria-label="Interactive artwork">
+<canvas width="820" height="640" tabindex="0" aria-label="Drag to rotate. Use the arrow keys to adjust."></canvas>
+<div class="tools">
+<button class="icon" id="motion" aria-label="Pause motion"><svg><use href="#pause"/></svg></button>
+<span id="hint"><svg><use href="#drag"/></svg><span>Drag the current</span></span>
+<button class="icon" id="copy" aria-label="Copy link to these settings"><svg><use href="#share"/></svg></button>
+<button class="icon" id="png" aria-label="Download artwork as PNG"><svg><use href="#download"/></svg></button>
+<button class="icon" id="focus" aria-label="Expand artwork"><svg><use href="#expand"/></svg></button>
+</div>
+</section>
+<section class="panel" aria-label="Experiment settings">
+<label id="wordrow" hidden>Text <input id="word" type="text" maxlength="10" autocomplete="off" spellcheck="false" placeholder="Hello"></label>
+<label><span id="nameA"></span><input id="a" type="range"><output id="oa" for="a"></output></label>
+<label><span id="nameB"></span><input id="b" type="range"><output id="ob" for="b"></output></label>
+<div class="buttons">
+<button id="surprise"><svg><use href="#shuffle"/></svg>Shuffle</button>
+<button id="keep"><svg><use href="#bookmark"/></svg><span>Save</span></button>
+<button class="icon" id="reset" aria-label="Reset experiment"><svg><use href="#undo"/></svg></button>
+</div>
+</section>
+</main>
+<nav aria-label="Experiments"><a href="/knot-theory/">Knot Theory</a><a href="/blue-current/">Blue Current</a><a href="/type-echo/">Type Echo</a><a href="/pocket-pool/">Pocket Pool</a></nav>
+<details id="notes"><summary>How do these lines stay together?</summary><p>Each blue line begins as a ring. A small wave changes its radius, then the current turns every point by a different angle according to its distance from the centre. Move the whirlpool toward the edge and look for thin white channels between the lines. Raise the density to turn the channels into shadows.</p></details>
+<noscript><img width="1200" height="630" src="https://www.partiush.com/print-current.jpg" alt="Blue Current by Partiush">These experiments need JavaScript. Enable it to play with the pieces.</noscript>
+<dialog aria-labelledby="dialog-title">
+<div class="dialoghead"><h2 id="dialog-title"></h2><button class="icon" id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+<div id="inside"></div>
+</dialog>
+<div role="status" id="status" aria-live="polite"></div>
+</body>
+</html>
