@@ -26,8 +26,8 @@
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <link rel="preload" href="/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=6e73308cc60f">
-<script defer src="/app.js?v=6e73308cc60f"></script>
+<link rel="stylesheet" href="/style.css?v=a20a445d9bbd">
+<script defer src="/app.js?v=a20a445d9bbd"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -53,7 +53,7 @@
 <div class="intro">
 <div class="ticket">
 <button id="back" aria-label="Previous experiment"><svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
-<span><span id="num">01</span> / <span id="total">04</span></span>
+<span><span id="num">01</span> / <span id="total">05</span></span>
 <button id="next" aria-label="Next experiment"><svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
 <i></i><span id="kind">Sculpture</span></div>
 <h1 aria-live="polite">Knot Theory</h1>
@@ -71,6 +71,9 @@
 </div>
 </section>
 <section class="panel" aria-label="Experiment settings">
+<div id="printTools" hidden>
+<button id="undoInk">Undo</button><button id="redoInk">Redo</button><button id="clearInk">Clear</button>
+</div>
 <label id="wordrow" hidden>Text <input id="word" type="text" maxlength="10" autocomplete="off" spellcheck="false" placeholder="Hello"></label>
 <label><span id="nameA"></span><input id="a" type="range"><output id="oa" for="a"></output></label>
 <label><span id="nameB"></span><input id="b" type="range"><output id="ob" for="b"></output></label>
@@ -81,7 +84,7 @@
 </div>
 </section>
 </main>
-<nav aria-label="Experiments"><a href="/knot-theory/">Knot Theory</a><a href="/blue-current/">Blue Current</a><a href="/type-echo/">Type Echo</a><a href="/pocket-pool/">Pocket Pool</a></nav>
+<nav aria-label="Experiments"><a href="/knot-theory/">Knot Theory</a><a href="/blue-current/">Blue Current</a><a href="/type-echo/">Type Echo</a><a href="/pocket-pool/">Pocket Pool</a><a href="/mirror-ink/">Mirror Ink</a></nav>
 <details id="notes"><summary>Where does the knot cross itself?</summary><p>Follow one ridge of the orange tube with your eye. The strand winds around an invisible doughnut and ends where it began. The three-turn version is a trefoil. Turn it edge-on to see which strand passes over the others, then change the number of turns and try tracing it again.</p></details>
 <noscript><img width="1200" height="630" src="https://www.partiush.com/print-knot.jpg" alt="Knot Theory by Partiush">These experiments need JavaScript. Enable it to play with the pieces.</noscript>
 <dialog aria-labelledby="dialog-title">
